@@ -200,7 +200,7 @@ describe('workshop status', () => {
       slug: A,
       status: 'open',
       opensDay: '2026-11-16',
-      closesDay: '2026-12-06',
+      closesDay: '2026-12-09',
     });
     expect(r.waves).toEqual([
       { wave: 'wave-1', label: 'first newsletter', opened: 5, joined: 4, stillIn: 3, cap: 150 },
@@ -233,7 +233,7 @@ describe('workshop status', () => {
     expect(text).toContain(
       'database: newest 2026-11-17, 1 day before today; a failed run on 2026-11-18',
     );
-    expect(text).toContain('today 2026-11-18 (UTC), day 3 of 21');
+    expect(text).toContain('today 2026-11-18 (UTC), day 3 of 24');
   });
 
   it("never lets a second workshop's rows into the first one's numbers", async () => {
