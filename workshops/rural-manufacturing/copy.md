@@ -49,13 +49,13 @@ Imagine, detail by detail, an alternative future for local production in America
 
 ## Welcome (under 120 words)
 
-<!-- The one paragraph of the welcome, above its one button, "I understand" (Buttons, i understand). It replaces the three intro screens and the consent screen (ADR 0019): what this is, how it works, and the consent. For the legal reviewers: tapping "I understand" is the consent, so the consent facts of the draft of 2 November (docs/participant-texts.md) are all here, in the same words: who runs it, no name, no email, no account, the answers locked on the phone, read and delete until 6 December 2026. "We cannot find out" predates the link of one's own (ADR 0018) and is the reviewers' to reword. "Please don't name real people" is said here once, and in the terms; the open card no longer repeats it. -->
+<!-- The one paragraph of the welcome, above its one button, "I understand" (Buttons, i understand). It replaces the three intro screens and the consent screen (ADR 0019): what this is, how it works, and the consent. For the legal reviewers: tapping "I understand" is the consent, so the consent facts of the draft of 2 November (docs/participant-texts.md) are all here, in the same words: who runs it, no name, no email, no account, the answers locked on the phone, read and delete until 9 December 2026. "We cannot find out" predates the link of one's own (ADR 0018) and is the reviewers' to reword. "Please don't name real people" is said here once, and in the terms; the open card no longer repeats it. -->
 
 This is a research project by Mechanism and Under Over Through about imagining alternative futures for local production in America. Dystopia and utopia are easy, but we want to explore the messy, unresolved middle, and imagine ways to thrive through systemic changes.
 
 You see one card at a time with a question: answer in your own words, or set it aside. Add details, think about the underlying systems. There are no wrong answers.
 
-You can use the same link you received to go back to the cards until December 6th 2026.
+You can use the same link you received to go back to the cards until December 9th 2026.
 
 We do not ask who you are: no name, no email, no account. Your answers are locked and only the research team can unlock them.
 
@@ -178,7 +178,7 @@ Mechanism and Under Over Through are asking a few questions about the future of 
 
 <!-- A few plain sentences on the "About this app" page, under "Remind me" and above "The technical details", which fold the trust page, the facts and the diagnostics away (ADR 0019). -->
 
-Your answers are locked on this phone before they are sent, and only the research team can unlock them. We never ask for your name or your email. This phone keeps your own answers readable for you. You can delete everything you sent, below, until 6 December 2026.
+Your answers are locked on this phone before they are sent, and only the research team can unlock them. We never ask for your name or your email. This phone keeps your own answers readable for you. You can delete everything you sent, below, until 9 December 2026.
 
 # The technical details
 
@@ -207,7 +207,7 @@ You can verify our claims in three ways. The security headers of this site, read
 
 ## Trust page: who, where, until when (under 100 words)
 
-Mechanism and Under Over Through own the answers jointly; Under Over Through runs the system. Everything is stored in the United States. Collection closes 6 December 2026. The week after, the team unlocks the answers on one computer and produces the research spreadsheet. On 5 February 2027 everything on the server is deleted, backups included.
+Mechanism and Under Over Through own the answers jointly; Under Over Through runs the system. Everything is stored in the United States. Collection closes 9 December 2026. The week after, the team unlocks the answers on one computer and produces the research spreadsheet. On 5 February 2027 everything on the server is deleted, backups included.
 
 ## Trust page: the honest limit (under 60 words)
 
@@ -228,7 +228,7 @@ Nobody can prove that a server keeps no record of a connection. That is why this
 - organizer: Under Over Through x Mechanism
 - data owners: Under Over Through and Mechanism, jointly
 - storage region: United States
-- collection closes: 6 December 2026
+- collection closes: 9 December 2026
 - deletion: 5 February 2027
 - hostname: worldbuilder.under-over-through.co
 - contact: privacy@under-over-through.co
@@ -302,7 +302,7 @@ Nobody can prove that a server keeps no record of a connection. That is why this
 
 <!-- The line above the "Delete everything and start over" button, at the end of "About this app", only once the phone has started. The last sentence is there because a link makes the same participant again (ADR 0018). -->
 
-Changed your mind? Everything you sent can be deleted, from this phone and from our server, any time until 6 December 2026. Opening your link again starts you over from nothing.
+Changed your mind? Everything you sent can be deleted, from this phone and from our server, any time until 9 December 2026. Opening your link again starts you over from nothing.
 
 ## Buttons (one or two words each)
 
@@ -337,7 +337,7 @@ Delete everything you sent, from this phone and from our server? It cannot be br
 
 **What we ask of you.** Answer honestly, or set a question aside. Do not forward your own link: it is the key to what you wrote. The two other links in the email are for forwarding.
 
-**Ending.** You can stop at any time by closing the app. You can delete everything you wrote at any time until 6 December 2026, from "About this app". After that date the answers are part of the research set and can no longer be removed one by one; everything is deleted on 5 February 2027. We may close the project earlier, in which case the app says so.
+**Ending.** You can stop at any time by closing the app. You can delete everything you wrote at any time until 9 December 2026, from "About this app". After that date the answers are part of the research set and can no longer be removed one by one; everything is deleted on 5 February 2027. We may close the project earlier, in which case the app says so.
 
 **No promises beyond these.** The app is provided as it is. If it fails, nothing you wrote is sent anywhere else, and your phone keeps unsent answers for fourteen days and sends them when it can.
 
@@ -367,9 +367,9 @@ Under Over Through runs this app; Mechanism is the research partner.
 
 **Your controls.** "About this app" shows everything we hold about you, as it is stored, and has a button that deletes all of it. The link in your email is the only way back to your answers, including from another phone; without it, neither you nor we can find them again. That is a limit of the design, and it is on purpose.
 
-**Until when.** Collection closes on 6 December 2026. In the week after, the research team unlocks the answers, removes any names, and produces the research spreadsheet. Everything on the server is deleted on 5 February 2027, backup copies included; the last copies expire within two weeks after that. The spreadsheet, which holds no code and no name, is kept by Under Over Through and Mechanism.
+**Until when.** Collection closes on 9 December 2026. In the week after, the research team unlocks the answers, removes any names, and produces the research spreadsheet. Everything on the server is deleted on 5 February 2027, backup copies included; the last copies expire within two weeks after that. The spreadsheet, which holds no code and no name, is kept by Under Over Through and Mechanism.
 
-**Changes.** If this policy changes while the project runs, the app shows the new text and the date it changed. 18 November 2026.
+**Changes.** If this policy changes while the project runs, the app shows the new text and the date it changed. 8 December 2026.
 
 **Contact.** info@under-over-through.co
 
@@ -573,7 +573,7 @@ Copied. Paste it into the email, then press "New set" for the next person.
 
 <!-- The text the person at Mechanism copies and pastes into the email, with a personal note around it. Plain text: no bold. The app fills [your link] with the recipient's own link and [spare link 1] and [spare link 2] with the two links to forward; keep each slot on a line of its own, and keep all three. -->
 
-This is your link, you can reopen it until December 6th:
+This is your link, you can reopen it until December 9th:
 
 [your link]
 

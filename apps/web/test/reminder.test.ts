@@ -106,7 +106,7 @@ describe('the calendar reminder', () => {
       opensDay: string;
       closesDay: string;
     };
-    expect(config.closesDay).toBe('2026-12-06');
+    expect(config.closesDay).toBe('2026-12-09');
     expect(readFileSync(join(root, 'copy.md'), 'utf8')).toContain('## Reminder');
   });
 });

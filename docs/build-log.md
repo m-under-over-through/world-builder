@@ -3404,3 +3404,44 @@ And from here:
 - **The integrator's look**, in the desktop app's browser, with two of the builder's builds and a server that swaps them. With the first build's copy on the device, the server was switched to the second build and the workshop's address opened: the page ran the first build's script; ten seconds later the same page was still there, not reloaded (a mark set on `window` right after the open was still set), while the copy on the device held the second build's script. The open after that ran the second build's script. Chrome's engine again, so not a second kind of browser.
 - **On staging**, after the first deploy: the served script contains no `location.reload` at all, the worker still starts with `self.skipWaiting(), e.clientsClaim()`, and `workbox-window` is gone from the copy's list.
 - **Marco, on staging, the same evening**, on iPhone Safari, laptop Chrome and laptop Safari, in ordinary tabs that had opened staging before. After the first deploy (`7885af8`): "yes, one jump and then nothing", the last reload of the old code on each. After the second deploy (`7e3627b`, a different script): two more opens on each, and "No jump at all". So the update was seen to wait in Safari and on an iPhone as well, by the one who asked for it. What he did not look at, and nobody has on a phone: that the second of those opens ran the new script. The integrator saw that step in Chrome's engine only.
+
+## 2026-12-08, Tuesday. Collection reopened until 9 December (pull request 82)
+
+### What and why
+
+Collection closed by itself after 6 December, on the device and on the server, as built. Two days later one participant wrote to say they had not finished in time, and Marco decided: "reopen it for 24 hours". A closing day is the same for everybody: the app does not know who anyone is, so it cannot be opened for one person.
+
+Looking at how it had closed turned up a fault in the design. The server counts its day in UTC (`todayDay` in `apps/api/src/app.ts`), and a device counts in its own time. So the server stopped accepting at midnight UTC, which was 7 pm Eastern and 4 pm Pacific on 6 December, while devices showed the cards until their own midnight. Answers written in those hours were refused with `WORKSHOP_CLOSED`. The device then showed "This workshop has closed. Thank you. The answers are being read now." and kept the answers. The server never saw them, so nobody can say how many there are. The runbook's entry for `WORKSHOP_CLOSED` had named this very case, an evening in Ohio, and the way out, a `closesDay` one day later than the announced day, as Marco's decision. The notes do not show that the question was ever put to him, and the integrator did not raise it at the go or no-go, where the dates were checked and the hour was not.
+
+### What exists now
+
+- `workshops/rural-manufacturing/workshop.json`: `closesDay` is `2026-12-09`. The build's sync writes it into the workshop's row (`syncWorkshop` updates the row it finds), so the server accepts again once the deploy is through, until midnight UTC at the end of 9 December: 7 pm Eastern that day.
+- The words say the same day. In `workshops/rural-manufacturing/copy.md`, nine places: the welcome ("until December 9th 2026"), the paragraph of "About this app" about deleting, the line above the delete button, the trust page's sentence and its variable, the terms' "Ending", the policy's "Until when", the invitation text ("until December 9th"), and one editor's note; and the policy's "Changes" line now ends "8 December 2026", since the policy says a change shows its date. `docs/participant-texts.md` carries the same texts and the same changes. No other word was touched.
+- Three tests held the old day and now hold the new one: the reminder built from the workshop folder, the status tool's summary, and the API test that sets its clock to the day after the closing day.
+- `docs/runbook.md`, `WORKSHOP_CLOSED`: what "the UTC day" means for a participant, and what was seen on 6 December.
+
+### How to verify by hand
+
+1. `npm run check`: 727 tests.
+2. Before the deploy, an empty join is refused as closed, and after it as invalid, which only an open workshop answers: `curl -s -X POST -H 'content-type: application/json' -d '' https://worldbuilder.under-over-through.co/api/rural-manufacturing/join` gives `WORKSHOP_CLOSED`, then `REQUEST_INVALID`. It stores nothing about anyone.
+3. In a new private tab, a link opens the welcome again, with "until December 9th 2026".
+4. A device that used the app before shows the closing screen once more on its first open, and the cards on the next (ADR 0029): its copy still has the old day. Whatever it had waiting is sent on that first open all the same, because the sync comes before the screen.
+
+### Decisions made on the way
+
+- **The whole of 9 December, not 24 hours to the minute.** The app knows days, not hours. Today, 8 December, would have ended at 7 pm Eastern, under half a day away.
+- **The words follow the day.** The terms and the policy promise deleting "until" the closing day; with the workshop open, the delete works again, so the words say 9 December. The right to delete is longer by three days, which is in the participants' favour.
+- **The server's hour is not changed in this pull request.** Making the closing day end when it has ended for every participant is a change to the API and wants its own decision. For this window the hour is told to the person: 7 pm Eastern on 9 December.
+- **No link is made by the operator for a named person.** Marco asked for a new link to send. A link he sends is a link he knows, and with the database in his hands he could then tie that person to their answers, which the three rules of the invitations exist to prevent. The person's own link from their invitation opens their cards where they left them. If it is lost, Mechanism makes a new set on the invitation page, or the person uses the wave's plain address, which carries nothing personal.
+
+### The review, and what the integrator saw
+
+- **The independent review** found nothing that damages or exposes what is stored, and nothing to fix before the merge. It read the upsert: the build's sync writes the workshop's own settings from the files, of which only `closesDay` differs; it leaves the status alone when it is already open, never touches participants, sessions, events or waves, and deletes nothing. It confirmed that a device with the old day still sends what it has waiting before it shows the closing screen.
+- **Its one point for a decision:** this window ends the same way the first did. At 7 pm Eastern on 9 December the server refuses, while a device with the new day shows the cards until its own midnight. Kept as it is, because Marco asked for one day: the person is told the hour, and the other way, `closesDay` on the 10th with the 9th in the words, is put to him.
+- **On staging**, with the branch deployed: an empty join answered `WORKSHOP_CLOSED` before the deploy and `REQUEST_INVALID` after it; a link opened the welcome with "until December 9th 2026"; a join, an answer and its sync went through, the page about the app said "until 9 December 2026" above the delete button, and the delete removed the test participant. What was not seen: a device with the old copy showing the closing screen once more; the desktop app's browser had no copy left.
+
+### Open questions
+
+- The answers refused on the evening of 6 December are on their writers' devices. They arrive only if those people open the app again before the window ends. Nobody has been told; that is Mechanism's and Marco's decision.
+- For the next workshop: the closing day should end when it has ended everywhere a participant lives, or the words should give the hour.
+- After 9 December the words keep saying 9 December, which is then the true last day.

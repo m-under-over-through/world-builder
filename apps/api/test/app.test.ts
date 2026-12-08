@@ -159,7 +159,7 @@ describe('workshop scoping and lifecycle', () => {
       `/api/${slug}/sync`,
       json({ sessions: [s], events: [answered(s.id)] }, auth(code)),
     );
-    clock.setDay('2026-12-07'); // the day after closesDay
+    clock.setDay('2026-12-10'); // the day after closesDay
     try {
       const attempts = [
         app.request(

@@ -2,7 +2,7 @@
 
 Drafts of 2 November 2026 for review by Marco and Mechanism's legal team. The terms and the privacy policy below are final since 18 November 2026: Marco read and edited them in `copy.md`, and the places in square brackets are decided (see the notes at the end). They are the same words as in `copy.md`; change both together. Written to be read on a phone: short sentences, plain words, nothing a participant has to scroll past to understand. The client lays these out from `workshops/<slug>/copy.md`; the words here go there once the review lands. Square brackets mark the places where the reviewers decide.
 
-The facts behind every sentence are in `docs/architecture-and-risk-plan.md`, sections 6.4 (what is never collected), 9 (what is stored), 13 (the trust page) and 14 (the end of the project). Dates for the rural-manufacturing workshop: collection closes 6 December 2026; everything is deleted on 5 February 2027.
+The facts behind every sentence are in `docs/architecture-and-risk-plan.md`, sections 6.4 (what is never collected), 9 (what is stored), 13 (the trust page) and 14 (the end of the project). Dates for the rural-manufacturing workshop: collection closes 9 December 2026; everything is deleted on 5 February 2027.
 
 ## Consent (the third intro screen, under 80 words)
 
@@ -10,7 +10,7 @@ This is a research project by Mechanism and Under Over Through about imagining a
 
 You see one card at a time with a question: answer in your own words, or set it aside. Add details, think about the underlying systems. There are no wrong answers.
 
-You can use the same link you received to go back to the cards until December 6th 2026.
+You can use the same link you received to go back to the cards until December 9th 2026.
 
 We do not ask who you are: no name, no email, no account. Your answers are locked and only the research team can unlock them.
 
@@ -26,7 +26,7 @@ We do not ask who you are: no name, no email, no account. Your answers are locke
 
 **What we ask of you.** Answer honestly, or set a question aside. Do not forward your own link: it is the key to what you wrote. The two other links in the email are for forwarding.
 
-**Ending.** You can stop at any time by closing the app. You can delete everything you wrote at any time until 6 December 2026, from "About this app" in the app. After that date the answers are part of the research set and can no longer be removed one by one; everything is deleted on 5 February 2027. We may close the project earlier, in which case the app says so.
+**Ending.** You can stop at any time by closing the app. You can delete everything you wrote at any time until 9 December 2026, from "About this app" in the app. After that date the answers are part of the research set and can no longer be removed one by one; everything is deleted on 5 February 2027. We may close the project earlier, in which case the app says so.
 
 **No promises beyond these.** The app is provided as it is. If it fails, nothing you wrote is sent anywhere else, and your phone keeps unsent answers for fourteen days and sends them when it can.
 
@@ -48,9 +48,9 @@ Under Over Through runs this app; Mechanism is the research partner.
 
 **Your controls.** "About this app" in the app shows everything we hold about you, as it is stored, and has a button that deletes all of it. The link in your email is the only way back to your answers, including from another phone; without it, neither you nor we can find them again. That is a limit of the design, and it is on purpose.
 
-**Until when.** Collection closes on 6 December 2026. In the week after, the research team unlocks the answers, removes any names, and produces the research spreadsheet. Everything on the server is deleted on 5 February 2027, backup copies included; the last copies expire within two weeks after that. The spreadsheet, which holds no code and no name, is kept by Under Over Through and Mechanism.
+**Until when.** Collection closes on 9 December 2026. In the week after, the research team unlocks the answers, removes any names, and produces the research spreadsheet. Everything on the server is deleted on 5 February 2027, backup copies included; the last copies expire within two weeks after that. The spreadsheet, which holds no code and no name, is kept by Under Over Through and Mechanism.
 
-**Changes.** If this policy changes while the project runs, the app shows the new text and the date it changed. 18 November 2026.
+**Changes.** If this policy changes while the project runs, the app shows the new text and the date it changed. 8 December 2026.
 
 **Contact.** info@under-over-through.co
 
@@ -64,15 +64,15 @@ Under Over Through runs this app; Mechanism is the research partner.
 
 **4. Check it yourself.** You can verify our claims in three ways. The security headers of this site, readable with any header scanner, forbid every outside script, image, font and connection. The network tab of your browser shows every request going to one address, this one. The source code is public at {source}, where the database has no column for a name or an email.
 
-**5. Your controls.** "About this app", linked at the foot of every screen, shows everything we hold about you as it is stored, and deletes all of it on request, any time until 6 December 2026.
+**5. Your controls.** "About this app", linked at the foot of every screen, shows everything we hold about you as it is stored, and deletes all of it on request, any time until 9 December 2026.
 
-**6. Who, where, until when.** Mechanism and Under Over Through own the answers jointly; Under Over Through runs the system. Everything is stored in the United States. Collection closes 6 December 2026. The week after, the team unlocks the answers on one computer and produces the research spreadsheet. On 5 February 2027 everything on the server is deleted, backups included.
+**6. Who, where, until when.** Mechanism and Under Over Through own the answers jointly; Under Over Through runs the system. Everything is stored in the United States. Collection closes 9 December 2026. The week after, the team unlocks the answers on one computer and produces the research spreadsheet. On 5 February 2027 everything on the server is deleted, backups included.
 
 **7. The honest limit.** Nobody can prove that a server keeps no record of a connection. That is why this one is built to hold nothing worth taking: no names, no readable answers, no way back from a code to a person.
 
 ## The data management plan (one paragraph, inside "About this app")
 
-Answers are locked on each phone with the research team's key and sent to a database in the United States. Every night a copy is locked again with a second key and kept for fourteen days in two places. On 6 December 2026 collection closes; the team unlocks the answers on one computer, removes any names, and produces the research spreadsheet. On 5 February 2027 the database and its backups are deleted, and the key that locks the answers is destroyed.
+Answers are locked on each phone with the research team's key and sent to a database in the United States. Every night a copy is locked again with a second key and kept for fourteen days in two places. On 9 December 2026 collection closes; the team unlocks the answers on one computer, removes any names, and produces the research spreadsheet. On 5 February 2027 the database and its backups are deleted, and the key that locks the answers is destroyed.
 
 ## Notes for the reviewers
 
