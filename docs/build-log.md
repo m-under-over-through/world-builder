@@ -3405,7 +3405,7 @@ And from here:
 - **On staging**, after the first deploy: the served script contains no `location.reload` at all, the worker still starts with `self.skipWaiting(), e.clientsClaim()`, and `workbox-window` is gone from the copy's list.
 - **Marco, on staging, the same evening**, on iPhone Safari, laptop Chrome and laptop Safari, in ordinary tabs that had opened staging before. After the first deploy (`7885af8`): "yes, one jump and then nothing", the last reload of the old code on each. After the second deploy (`7e3627b`, a different script): two more opens on each, and "No jump at all". So the update was seen to wait in Safari and on an iPhone as well, by the one who asked for it. What he did not look at, and nobody has on a phone: that the second of those opens ran the new script. The integrator saw that step in Chrome's engine only.
 
-## 2026-12-08, Tuesday. Collection reopened until 9 December (pull request PR_NUMBER)
+## 2026-12-08, Tuesday. Collection reopened until 9 December (pull request 82)
 
 ### What and why
 
